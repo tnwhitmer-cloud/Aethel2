@@ -1,7 +1,6 @@
 ---
-title: My GitHub Pages Notebook!
+title: Welcome to Quartz
 ---
-
-Hello world!
-
-Test 123
+Hekk
+This is a blank Quartz installation.
+See the [documentation](https://quartz.jzhao.xyz) for how to get started.
